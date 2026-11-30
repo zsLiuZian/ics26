@@ -14,9 +14,10 @@ layout: default
 
 # 重要通知
 
+- **2026.11.30：第 20、21 讲作业已发布，截止时间为 12.9 23:59**
 - **2026.11.23：第 18、19 讲作业已发布，截止时间为 12.2 23:59**
-- **2026.11.11: 第 15、16 讲作业已发布，截止时间为 11.25 23:59**
-- **2026.11.9: Lab6 已发布，截止时间为 11.26 23:59**
+- 2026.11.11: 第 15、16 讲作业已发布，截止时间为 11.25 23:59
+- 2026.11.9: Lab6 已发布，截止时间为 11.26 23:59
 - 2026.11.2：第 13、14 讲作业已发布，截止时间为 11.11 23:59
 - 2026.10.28：Lab5 已发布，截止时间为 11.12 23:59
 - 2026.10.26：第 11、12 讲作业已发布，截止时间为 11.4 23:59
@@ -153,11 +154,11 @@ layout: default
   - <span style="background-color: #FFFF00; padding: 4px 4px">陈高远 Lec18</span> [[课件](/resource/seminar/Lec18.pptx)] 
   - 助教 Week12 [[课件](/resource/seminar/Week12.pptx)]
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.11.26（周四）：**Lec20 Virtual Memory: Systems** [[课件](/resource/lecture/ICS20-VM2-20261126.pdf)]
+  大班</span> 2026.11.26（周四）：**Lec20 Virtual Memory: Systems** [[课件](/resource/lecture/ICS20-VM2-20261126.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第20讲.pdf)]
 
 ## 第13周
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.11.30（周一）：**Lec21 Dynamic Memory Allocation** [[课件](/resource/lecture/ICS21-DMM-20261130.pdf)]
+  大班</span> 2026.11.30（周一）：**Lec21 Dynamic Memory Allocation** [[课件](/resource/lecture/ICS21-DMM-20261130.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第21讲.pdf)]
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.2（周三）：
   - <span style="background-color: #FFFF00; padding: 4px 4px">金于珑 Lec19</span> 
