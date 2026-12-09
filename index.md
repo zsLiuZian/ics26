@@ -171,12 +171,12 @@ layout: default
 
 ## 第14周
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.12.7（周一）：**Lec22 Network Programming I** 
+  大班</span> 2026.12.7（周一）：**Lec22 Network Programming I** [[课件](/resource/lecture/ICS22-network-20261207.pptx)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第22讲.pdf)]
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.9（周三）：
-  - <span style="background-color: #FFFF00; padding: 4px 4px">彭在麟 Lec21</span> 
-  - <span style="background-color: #FFFF00; padding: 4px 4px">肖涵 Lec22</span> 
-  - 助教 Week14
+  - <span style="background-color: #FFFF00; padding: 4px 4px">彭在麟 Lec21</span> [[课件](/resource/seminar/Lec21.pptx)]
+  - <span style="background-color: #FFFF00; padding: 4px 4px">肖涵 Lec22</span> [[课件](/resource/seminar/Lec22.pptx)]
+  - 助教 Week14 [[课件](/resource/seminar/Week14.pptx)]
   
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
   大班</span> 2026.12.10（周四）：**Lec23 Network Programming II**
