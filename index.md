@@ -14,9 +14,10 @@ layout: default
 
 # 重要通知
 
+- **2026.12.13：Lab8 已发布，截止时间为 12.27 23:59**
 - **2026.11.30：Lab7 已发布，截止时间为 12.15 23:59**
-- **2026.11.30：第 20、21 讲作业已发布，截止时间为 12.9 23:59**
-- **2026.11.23：第 18、19 讲作业已发布，截止时间为 12.2 23:59**
+- 2026.11.30：第 20、21 讲作业已发布，截止时间为 12.9 23:59
+- 2026.11.23：第 18、19 讲作业已发布，截止时间为 12.2 23:59
 - 2026.11.11：第 15、16 讲作业已发布，截止时间为 11.25 23:59
 - 2026.11.9：Lab6 已发布，截止时间为 11.26 23:59
 - 2026.11.2：第 13、14 讲作业已发布，截止时间为 11.11 23:59
@@ -163,7 +164,7 @@ layout: default
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.2（周三）：
   - <span style="background-color: #FFFF00; padding: 4px 4px">金于珑 Lec19</span> [[课件](/resource/seminar/Lec19.pptx)]
-  - <span style="background-color: #FFFF00; padding: 4px 4px">张睿超 Lec20</span> 
+  - <span style="background-color: #FFFF00; padding: 4px 4px">张睿超 Lec20</span> [[课件](/resource/seminar/Lec20.pptx)]
   - 助教 Week13 [[课件](/resource/seminar/Week13.pptx)]
   
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
@@ -171,7 +172,7 @@ layout: default
 
 ## 第14周
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.12.7（周一）：**Lec22 Network Programming I** [[课件](/resource/lecture/ICS22-network-20261207.pptx)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第22讲.pdf)]
+  大班</span> 2026.12.7（周一）：**Lec22 Network Programming I** [[课件](/resource/lecture/ICS22-network-20261207.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第22讲.pdf)]
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.9（周三）：
   - <span style="background-color: #FFFF00; padding: 4px 4px">彭在麟 Lec21</span> [[课件](/resource/seminar/Lec21.pptx)]
@@ -179,23 +180,23 @@ layout: default
   - 助教 Week14 [[课件](/resource/seminar/Week14.pptx)]
   
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.12.10（周四）：**Lec23 Network Programming II**
+  大班</span> 2026.12.10（周四）：**Lec23 Network Programming II** [[课件](/resource/lecture/ICS23-netprog-20261210.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第23-26讲.pdf)]
 
 ## 第15周
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.12.14（周一）：**Lec24 Concurrent Programming**  
+  大班</span> 2026.12.14（周一）：**Lec24 Concurrent Programming** [[课件](/resource/lecture/ICS24-CONC-20261214.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第23-26讲.pdf)]
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.16（周三）：
-  - <span style="background-color: #FFFF00; padding: 4px 4px">王佳祺 Lec23</span> 
+  - <span style="background-color: #FFFF00; padding: 4px 4px">王佳祺 Lec23</span> [[课件](/resource/seminar/Lec23.pdf)]
   - <span style="background-color: #FFFF00; padding: 4px 4px">曹宸睿 Lec24</span> 
-  - 助教 Week15 
+  - 助教 Week15 [[课件](/resource/seminar/Week15.pptx)]
   
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.12.17（周四）：**Lec25 Synchronization: Basic**
+  大班</span> 2026.12.17（周四）：**Lec25 Synchronization: Basic** [[课件](/resource/lecture/ICS25-SYNC1-20261217.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第23-26讲.pdf)]
 
 ## 第16周
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
-  大班</span> 2026.12.21（周一）：**Lec26 Synchronization: Advanced**
+  大班</span> 2026.12.21（周一）：**Lec26 Synchronization: Advanced** [[课件](/resource/lecture/ICS26-SYNC2-20261221.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第23-26讲.pdf)]
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.23（周三）：
   - <span style="background-color: #FFFF00; padding: 4px 4px">赵伟硕 Lec25</span> 
