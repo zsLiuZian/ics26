@@ -15,7 +15,7 @@ layout: default
 # 重要通知
 
 - **2026.12.13：Lab8 已发布，截止时间为 12.27 23:59**
-- **2026.11.30：Lab7 已发布，截止时间为 12.15 23:59**
+- 2026.11.30：Lab7 已发布，截止时间为 12.15 23:59
 - 2026.11.30：第 20、21 讲作业已发布，截止时间为 12.9 23:59
 - 2026.11.23：第 18、19 讲作业已发布，截止时间为 12.2 23:59
 - 2026.11.11：第 15、16 讲作业已发布，截止时间为 11.25 23:59
@@ -199,9 +199,9 @@ layout: default
   大班</span> 2026.12.21（周一）：**Lec26 Synchronization: Advanced** [[课件](/resource/lecture/ICS26-SYNC2-20261221.pdf)/[研讨+作业](/resource/homework/ICS小班研讨题和作业题-第23-26讲.pdf)]
 - <span style="background-color: #d10b3cff; border-radius: 8px; padding: 4px 4px; color: white">
   小班</span> 2026.12.23（周三）：
-  - <span style="background-color: #FFFF00; padding: 4px 4px">赵伟硕 Lec25</span> 
-  - <span style="background-color: #FFFF00; padding: 4px 4px">张峻硕 Lec26</span>
-  - 助教 Week16
+  - <span style="background-color: #FFFF00; padding: 4px 4px">赵伟硕 Lec25</span> [[课件](/resource/seminar/Lec25.pptx)]
+  - <span style="background-color: #FFFF00; padding: 4px 4px">张峻硕 Lec26</span> [[课件](/resource/seminar/Lec26.pptx)]
+  - 助教 Week16 [[课件](/resource/seminar/Week16.pptx)]
   
 - <span style="background-color: #262680ff; border-radius: 8px; padding: 4px 4px; color: white">
   大班</span> 2026.12.24（周四）：<span style="color: red; font-weight: bold;">Lab测验 Lab1~Lab8</span> 
